@@ -1,0 +1,34 @@
+{
+  "name": "ship-check",
+  "version": "0.1.0",
+  "description": "Check a deployed app for missing security headers and API keys exposed in its JavaScript.",
+  "type": "module",
+  "bin": {
+    "ship-check": "bin/ship-check.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "security",
+    "headers",
+    "api-keys",
+    "secrets",
+    "vibe-coding",
+    "supabase"
+  ],
+  "license": "MIT",
+  "author": "Arclay",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arclay-tn/ship-check.git"
+  }
+}

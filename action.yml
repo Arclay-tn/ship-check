@@ -1,0 +1,26 @@
+name: ship-check
+description: Check a deployed site for missing security headers and API keys exposed in its JavaScript.
+author: Arclay
+branding:
+  icon: shield
+  color: blue
+inputs:
+  url:
+    description: Public URL of the deployed site.
+    required: true
+  fail-on:
+    description: Fail the step on "critical" (default), "any" or "none".
+    required: false
+    default: critical
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+    - name: Run ship-check
+      shell: bash
+      env:
+        SHIP_CHECK_URL: ${{ inputs.url }}
+        SHIP_CHECK_FAIL_ON: ${{ inputs.fail-on }}
+      run: node "${{ github.action_path }}/bin/ship-check.mjs" "$SHIP_CHECK_URL" --fail-on "$SHIP_CHECK_FAIL_ON"
