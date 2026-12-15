@@ -1,5 +1,5 @@
-name: ship-check
-description: Check a deployed site for missing security headers and API keys exposed in its JavaScript.
+name: Ship Check - post-deploy security check
+description: Check a deployed site for missing security headers and API keys exposed in its JavaScript, right after you deploy.
 author: Arclay
 branding:
   icon: shield
