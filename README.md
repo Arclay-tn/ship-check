@@ -38,7 +38,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npx vercel deploy --prod --yes --token ${{ secrets.VERCEL_TOKEN }}
-      - uses: Arclay-tn/ship-check@main
+      - uses: Arclay-tn/ship-check@v1
         with:
           url: https://your-app.vercel.app
           fail-on: critical
@@ -48,7 +48,7 @@ Netlify example:
 
 ```yaml
       - run: npx netlify deploy --prod --dir=dist --auth ${{ secrets.NETLIFY_AUTH_TOKEN }} --site ${{ secrets.NETLIFY_SITE_ID }}
-      - uses: Arclay-tn/ship-check@main
+      - uses: Arclay-tn/ship-check@v1
         with:
           url: https://your-app.netlify.app
 ```
