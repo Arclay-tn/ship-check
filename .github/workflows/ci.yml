@@ -1,0 +1,25 @@
+name: CI
+on:
+  pull_request:
+    branches: [dev, staging, main]
+    paths-ignore: ['docs/**', '**/*.md', 'graphify-out/**']
+  push:
+    branches: [dev]
+    paths-ignore: ['docs/**', '**/*.md', 'graphify-out/**']
+  workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  test:
+    # Same gate as scripts/ci-local.sh. CI_RUNNER var can point at a self-hosted runner; falls back to GitHub-hosted.
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: bash scripts/ci-local.sh
