@@ -93,3 +93,7 @@ It runs on your machine (or your CI runner). The only network traffic is to the 
 ## License
 
 MIT. Made by Arclay ([Automatic QA](https://automatic-qa.arclay.tn/for-ai-coders?utm_source=ship-check)).
+
+## CI when GitHub minutes run out
+
+Run `scripts/ci-local.sh`; its pass is the merge evidence. It mirrors `.github/workflows/ci.yml`. Branches: dev -> staging -> main.
