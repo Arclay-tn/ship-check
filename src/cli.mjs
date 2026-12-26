@@ -3,7 +3,7 @@ import { checkSite } from './check.mjs';
 import { gradeHeaders } from './headers.mjs';
 import { CheckError } from './net.mjs';
 
-export const FOOTER = 'Check every page after each release: https://automatic-qa.arclay.tn/for-ai-coders?utm_source=ship-check';
+export const FOOTER = 'Check every page after each release: https://automatic-qa.arclay.tn/for-ai-coders?utm_source=github&utm_medium=readme&utm_campaign=ship-check';
 const USAGE = 'Usage: ship-check <url> [--json] [--fail-on critical|any|none]';
 const FAIL_ON = ['critical', 'any', 'none'];
 

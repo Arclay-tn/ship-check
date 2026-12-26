@@ -75,7 +75,7 @@ Public by design, check the safeguard:
 
 Script files that point to a source map: 0
 
-Check every page after each release: https://automatic-qa.arclay.tn/for-ai-coders?utm_source=ship-check
+Check every page after each release: https://automatic-qa.arclay.tn/for-ai-coders?utm_source=github&utm_medium=readme&utm_campaign=ship-check
 ```
 
 ## What it does not do
@@ -92,7 +92,7 @@ It runs on your machine (or your CI runner). The only network traffic is to the 
 
 ## License
 
-MIT. Made by Arclay ([Automatic QA](https://automatic-qa.arclay.tn/for-ai-coders?utm_source=ship-check)).
+MIT. Made by Arclay ([Automatic QA](https://automatic-qa.arclay.tn/for-ai-coders?utm_source=github&utm_medium=readme&utm_campaign=ship-check)).
 
 ## CI when GitHub minutes run out
 
