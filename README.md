@@ -2,7 +2,7 @@
 
 Check a deployed app for two common launch mistakes: missing security headers, and secret API keys shipped inside the JavaScript that browsers download. Made for apps built with Lovable, Bolt, v0, Replit, Cursor or Claude Code.
 
-In a scan of 807 apps launched on Show HN in 2025–2026, 81% sent no Content-Security-Policy and one exposed a live Stripe secret key.
+In our [study of 804 live apps launched on Show HN](https://automatic-qa.arclay.tn/research/vibe-coded-apps-2026?utm_source=github&utm_medium=readme&utm_campaign=ship-check) (9 December 2026), 87% sent no Content-Security-Policy.
 
 ## What it checks
 
